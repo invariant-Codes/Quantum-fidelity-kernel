@@ -1,0 +1,95 @@
+{
+  "started_utc": "2026-10-19T07:36:36.018633+00:00",
+  "dataset": "Wisconsin Diagnostic Breast Cancer (scikit-learn load_breast_cancer)",
+  "features": [
+    "mean radius",
+    "mean texture"
+  ],
+  "shots_per_circuit": 1024,
+  "repetitions": 1,
+  "input_bandwidth": 0.25,
+  "requested_train_points": 10,
+  "requested_test_points": 3,
+  "status": "completed",
+  "selected_train_indices": [
+    2,
+    29,
+    47,
+    61,
+    98,
+    101,
+    113,
+    116,
+    123,
+    137
+  ],
+  "selected_test_indices": [
+    0,
+    1,
+    2
+  ],
+  "selected_train_points_standardized": [
+    [
+      0.0653410011708627,
+      0.03951795154287169
+    ],
+    [
+      0.2783216469705626,
+      0.019320340790449444
+    ],
+    [
+      -0.07230886958714272,
+      -0.21999074418522138
+    ],
+    [
+      0.4228197700050859,
+      0.33207728304765605
+    ],
+    [
+      0.024251487511756615,
+      0.14417829816906025
+    ],
+    [
+      -0.2462544774106918,
+      -0.40299333857838143
+    ],
+    [
+      -0.010674599098483555,
+      0.18457351967390495
+    ],
+    [
+      -0.4018467691331736,
+      -0.2554895752046304
+    ],
+    [
+      0.18655506646522566,
+      0.30698328180979795
+    ],
+    [
+      -0.0004022206837070049,
+      0.3522748938000785
+    ]
+  ],
+  "selected_test_points_standardized": [
+    [
+      0.05369897230078263,
+      0.850482625693163
+    ],
+    [
+      0.36597927610998904,
+      0.2567952793340818
+    ],
+    [
+      -0.14353069326292658,
+      -0.09146049394253365
+    ]
+  ],
+  "transpilation": {
+    "optimization_level": 1,
+    "seed_transpiler": 2026
+  },
+  "backend": "ibm_marrakesh",
+  "job_id": "dbash57i0auc7392hjug",
+  "circuit_count": 75,
+  "finished_utc": "2026-10-19T07:37:22.436937+00:00"
+}

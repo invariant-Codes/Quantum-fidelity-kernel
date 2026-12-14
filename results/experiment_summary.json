@@ -1,0 +1,457 @@
+{
+  "seed": 2026,
+  "dataset": {
+    "name": "Wisconsin Diagnostic Breast Cancer (scikit-learn load_breast_cancer)",
+    "source_observations": 569,
+    "observations": 200,
+    "sampling": "deterministic balanced subset, 100 per class, seed 2026",
+    "features_used": [
+      "mean radius",
+      "mean texture"
+    ],
+    "class_mapping": {
+      "0": "malignant",
+      "1": "benign"
+    }
+  },
+  "split": {
+    "test_size": 0.25,
+    "random_state": 2026,
+    "stratified": true
+  },
+  "cv": {
+    "folds": 5,
+    "scaler": "fit separately on each training fold"
+  },
+  "feature_map": {
+    "type": "ZZFeatureMap",
+    "qubits": 2,
+    "reference": {
+      "reps": 2,
+      "bandwidth": 1.0
+    },
+    "cv_selected": {
+      "reps": 1,
+      "bandwidth": 0.25
+    }
+  },
+  "kernel_checks": {
+    "reference": {
+      "range_ok": true,
+      "symmetric_ok": true,
+      "diagonal_ok": true,
+      "min_eigenvalue": -1.0943201697808218e-14,
+      "psd_ok": true
+    },
+    "cv_selected": {
+      "range_ok": true,
+      "symmetric_ok": true,
+      "diagonal_ok": true,
+      "min_eigenvalue": -1.3770666005928772e-14,
+      "psd_ok": true
+    }
+  },
+  "quantum": {
+    "best_params": {
+      "C": 100.0,
+      "reps": 1,
+      "bandwidth": 0.25
+    },
+    "cv_accuracy_by_C": {
+      "0.1": 0.8133333333333332,
+      "1.0": 0.8466666666666667,
+      "10.0": 0.86,
+      "100.0": 0.8666666666666668
+    },
+    "selection_rule": "highest mean five-fold training CV accuracy across the parameter grid"
+  },
+  "rbf": {
+    "best_params": {
+      "C": 10.0,
+      "gamma": 0.1
+    },
+    "best_cv_accuracy": 0.8733333333333334
+  },
+  "comparison": {
+    "quantum_accuracy": 0.9,
+    "quantum_confusion_matrix": [
+      [
+        21,
+        4
+      ],
+      [
+        1,
+        24
+      ]
+    ],
+    "n_train": 150,
+    "n_test": 50,
+    "K_train_shape": [
+      150,
+      150
+    ],
+    "K_test_train_shape": [
+      50,
+      150
+    ],
+    "rbf_accuracy": 0.86,
+    "rbf_confusion_matrix": [
+      [
+        21,
+        4
+      ],
+      [
+        3,
+        22
+      ]
+    ]
+  },
+  "reference_comparison": {
+    "quantum_accuracy": 0.46,
+    "quantum_confusion_matrix": [
+      [
+        14,
+        11
+      ],
+      [
+        16,
+        9
+      ]
+    ],
+    "n_train": 150,
+    "n_test": 50,
+    "K_train_shape": [
+      150,
+      150
+    ],
+    "K_test_train_shape": [
+      50,
+      150
+    ],
+    "rbf_accuracy": 0.86,
+    "rbf_confusion_matrix": [
+      [
+        21,
+        4
+      ],
+      [
+        3,
+        22
+      ]
+    ]
+  },
+  "parameter_study": [
+    {
+      "reps": 1,
+      "bandwidth": 0.25,
+      "best_C": 100.0,
+      "cv_accuracy": 0.8666666666666668,
+      "test_accuracy": 0.9,
+      "offdiag_variance": 0.09074751791693834
+    },
+    {
+      "reps": 1,
+      "bandwidth": 0.5,
+      "best_C": 0.1,
+      "cv_accuracy": 0.7866666666666666,
+      "test_accuracy": 0.9,
+      "offdiag_variance": 0.057207308432293554
+    },
+    {
+      "reps": 1,
+      "bandwidth": 1.0,
+      "best_C": 10.0,
+      "cv_accuracy": 0.49333333333333335,
+      "test_accuracy": 0.66,
+      "offdiag_variance": 0.04636690268104456
+    },
+    {
+      "reps": 1,
+      "bandwidth": 2.0,
+      "best_C": 1.0,
+      "cv_accuracy": 0.47333333333333333,
+      "test_accuracy": 0.38,
+      "offdiag_variance": 0.04829036925462112
+    },
+    {
+      "reps": 1,
+      "bandwidth": 4.0,
+      "best_C": 1.0,
+      "cv_accuracy": 0.48,
+      "test_accuracy": 0.6,
+      "offdiag_variance": 0.04743336481720407
+    },
+    {
+      "reps": 2,
+      "bandwidth": 0.25,
+      "best_C": 1.0,
+      "cv_accuracy": 0.8533333333333333,
+      "test_accuracy": 0.9,
+      "offdiag_variance": 0.0864469343957586
+    },
+    {
+      "reps": 2,
+      "bandwidth": 0.5,
+      "best_C": 100.0,
+      "cv_accuracy": 0.6866666666666666,
+      "test_accuracy": 0.7,
+      "offdiag_variance": 0.06298243519934119
+    },
+    {
+      "reps": 2,
+      "bandwidth": 1.0,
+      "best_C": 1.0,
+      "cv_accuracy": 0.47333333333333333,
+      "test_accuracy": 0.46,
+      "offdiag_variance": 0.054485226609998674
+    },
+    {
+      "reps": 2,
+      "bandwidth": 2.0,
+      "best_C": 1.0,
+      "cv_accuracy": 0.5066666666666667,
+      "test_accuracy": 0.56,
+      "offdiag_variance": 0.05549930842391833
+    },
+    {
+      "reps": 2,
+      "bandwidth": 4.0,
+      "best_C": 100.0,
+      "cv_accuracy": 0.5199999999999999,
+      "test_accuracy": 0.52,
+      "offdiag_variance": 0.05174384025354455
+    },
+    {
+      "reps": 3,
+      "bandwidth": 0.25,
+      "best_C": 1.0,
+      "cv_accuracy": 0.8066666666666666,
+      "test_accuracy": 0.86,
+      "offdiag_variance": 0.07672231609510038
+    },
+    {
+      "reps": 3,
+      "bandwidth": 0.5,
+      "best_C": 1.0,
+      "cv_accuracy": 0.72,
+      "test_accuracy": 0.68,
+      "offdiag_variance": 0.06137935945526741
+    },
+    {
+      "reps": 3,
+      "bandwidth": 1.0,
+      "best_C": 100.0,
+      "cv_accuracy": 0.4800000000000001,
+      "test_accuracy": 0.46,
+      "offdiag_variance": 0.05685037545634034
+    },
+    {
+      "reps": 3,
+      "bandwidth": 2.0,
+      "best_C": 100.0,
+      "cv_accuracy": 0.4533333333333333,
+      "test_accuracy": 0.58,
+      "offdiag_variance": 0.05830045937514062
+    },
+    {
+      "reps": 3,
+      "bandwidth": 4.0,
+      "best_C": 10.0,
+      "cv_accuracy": 0.5,
+      "test_accuracy": 0.64,
+      "offdiag_variance": 0.06011180790250191
+    },
+    {
+      "reps": 4,
+      "bandwidth": 0.25,
+      "best_C": 100.0,
+      "cv_accuracy": 0.7533333333333333,
+      "test_accuracy": 0.9,
+      "offdiag_variance": 0.07132205755352519
+    },
+    {
+      "reps": 4,
+      "bandwidth": 0.5,
+      "best_C": 1.0,
+      "cv_accuracy": 0.6066666666666667,
+      "test_accuracy": 0.58,
+      "offdiag_variance": 0.05285028583635865
+    },
+    {
+      "reps": 4,
+      "bandwidth": 1.0,
+      "best_C": 0.1,
+      "cv_accuracy": 0.48,
+      "test_accuracy": 0.5,
+      "offdiag_variance": 0.04939243974430715
+    },
+    {
+      "reps": 4,
+      "bandwidth": 2.0,
+      "best_C": 100.0,
+      "cv_accuracy": 0.5,
+      "test_accuracy": 0.52,
+      "offdiag_variance": 0.04949823918529658
+    },
+    {
+      "reps": 4,
+      "bandwidth": 4.0,
+      "best_C": 100.0,
+      "cv_accuracy": 0.5133333333333333,
+      "test_accuracy": 0.56,
+      "offdiag_variance": 0.054361579649926405
+    }
+  ],
+  "shot_study": [
+    {
+      "shots": 128,
+      "repeats": 5,
+      "train_circuits_per_repeat": 780,
+      "test_train_circuits_per_repeat": 640,
+      "total_circuits_per_repeat": 1420,
+      "selected_C_from_exact_training_CV": 1.0,
+      "exact_subset_test_accuracy": 0.5625,
+      "accuracy_tolerance": 0.0625,
+      "accuracy_mean": 0.575,
+      "accuracy_std": 0.05229125165837972,
+      "accuracy_min": 0.5,
+      "accuracy_max": 0.625,
+      "kernel_rmse_mean": 0.0342737827549149,
+      "kernel_rmse_std": 0.001065781795019382,
+      "match_rate_within_tolerance": 1.0,
+      "runs": [
+        {
+          "seed": 2026,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.03461102178782386,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2027,
+          "test_accuracy": 0.5,
+          "kernel_rmse": 0.03305868924926199,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2028,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.035695060098651005,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2029,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.0333752948642909,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2030,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.03462884777454676,
+          "matches_within_one_test_example": true
+        }
+      ]
+    },
+    {
+      "shots": 512,
+      "repeats": 5,
+      "train_circuits_per_repeat": 780,
+      "test_train_circuits_per_repeat": 640,
+      "total_circuits_per_repeat": 1420,
+      "selected_C_from_exact_training_CV": 1.0,
+      "exact_subset_test_accuracy": 0.5625,
+      "accuracy_tolerance": 0.0625,
+      "accuracy_mean": 0.5875,
+      "accuracy_std": 0.05590169943749474,
+      "accuracy_min": 0.5,
+      "accuracy_max": 0.625,
+      "kernel_rmse_mean": 0.017214773926322657,
+      "kernel_rmse_std": 0.00032720032651381185,
+      "match_rate_within_tolerance": 1.0,
+      "runs": [
+        {
+          "seed": 2026,
+          "test_accuracy": 0.5,
+          "kernel_rmse": 0.017109137397014106,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2027,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.017740955808530728,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2028,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.017301524845894964,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2029,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.01700592137645445,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2030,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.016916330203719042,
+          "matches_within_one_test_example": true
+        }
+      ]
+    },
+    {
+      "shots": 2048,
+      "repeats": 5,
+      "train_circuits_per_repeat": 780,
+      "test_train_circuits_per_repeat": 640,
+      "total_circuits_per_repeat": 1420,
+      "selected_C_from_exact_training_CV": 1.0,
+      "exact_subset_test_accuracy": 0.5625,
+      "accuracy_tolerance": 0.0625,
+      "accuracy_mean": 0.5875,
+      "accuracy_std": 0.03423265984407288,
+      "accuracy_min": 0.5625,
+      "accuracy_max": 0.625,
+      "kernel_rmse_mean": 0.008421409144054174,
+      "kernel_rmse_std": 0.0003071164653457107,
+      "match_rate_within_tolerance": 1.0,
+      "runs": [
+        {
+          "seed": 2026,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.008550143551437019,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2027,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.008749455028707146,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2028,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.008618546896245055,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2029,
+          "test_accuracy": 0.5625,
+          "kernel_rmse": 0.008079825734050992,
+          "matches_within_one_test_example": true
+        },
+        {
+          "seed": 2030,
+          "test_accuracy": 0.625,
+          "kernel_rmse": 0.008109074509830663,
+          "matches_within_one_test_example": true
+        }
+      ]
+    }
+  ],
+  "hardware": {
+    "status": "completed"
+  }
+}

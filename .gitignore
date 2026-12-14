@@ -1,0 +1,11 @@
+.venv/
+.deps/
+.mplconfig/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

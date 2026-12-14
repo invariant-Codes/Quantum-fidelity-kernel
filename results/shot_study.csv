@@ -1,0 +1,4 @@
+shots,repeats,train_circuits_per_repeat,test_train_circuits_per_repeat,total_circuits_per_repeat,selected_C_from_exact_training_CV,exact_subset_test_accuracy,accuracy_tolerance,accuracy_mean,accuracy_std,accuracy_min,accuracy_max,kernel_rmse_mean,kernel_rmse_std,match_rate_within_tolerance
+128,5,780,640,1420,1.0,0.5625,0.0625,0.575,0.05229125165837972,0.5,0.625,0.0342737827549149,0.001065781795019382,1.0
+512,5,780,640,1420,1.0,0.5625,0.0625,0.5875,0.05590169943749474,0.5,0.625,0.017214773926322657,0.00032720032651381185,1.0
+2048,5,780,640,1420,1.0,0.5625,0.0625,0.5875,0.03423265984407288,0.5625,0.625,0.008421409144054174,0.0003071164653457107,1.0

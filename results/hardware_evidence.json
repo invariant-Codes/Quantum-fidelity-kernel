@@ -1,0 +1,1000 @@
+{
+  "status": "submitted_and_completed",
+  "dataset": "Wisconsin Diagnostic Breast Cancer (scikit-learn load_breast_cancer)",
+  "features": [
+    "mean radius",
+    "mean texture"
+  ],
+  "backend": "ibm_marrakesh",
+  "execution_time_utc": "2026-10-19T07:37:22.435156+00:00",
+  "job_id": "dbash57i0auc7392hjug",
+  "shots_per_circuit": 1024,
+  "circuit_count": 75,
+  "training_points": 10,
+  "test_points": 3,
+  "repetitions": 1,
+  "input_bandwidth": 0.25,
+  "optimization_level": 1,
+  "seed_transpiler": 2026,
+  "layout": "TranspileLayout(initial_layout=Layout({\n0: <Qubit register=(2, \"q\"), index=0>,\n1: <Qubit register=(2, \"q\"), index=1>,\n2: <Qubit register=(154, \"ancilla\"), index=0>,\n3: <Qubit register=(154, \"ancilla\"), index=1>,\n4: <Qubit register=(154, \"ancilla\"), index=2>,\n5: <Qubit register=(154, \"ancilla\"), index=3>,\n6: <Qubit register=(154, \"ancilla\"), index=4>,\n7: <Qubit register=(154, \"ancilla\"), index=5>,\n8: <Qubit register=(154, \"ancilla\"), index=6>,\n9: <Qubit register=(154, \"ancilla\"), index=7>,\n10: <Qubit register=(154, \"ancilla\"), index=8>,\n11: <Qubit register=(154, \"ancilla\"), index=9>,\n12: <Qubit register=(154, \"ancilla\"), index=10>,\n13: <Qubit register=(154, \"ancilla\"), index=11>,\n14: <Qubit register=(154, \"ancilla\"), index=12>,\n15: <Qubit register=(154, \"ancilla\"), index=13>,\n16: <Qubit register=(154, \"ancilla\"), index=14>,\n17: <Qubit register=(154, \"ancilla\"), index=15>,\n18: <Qubit register=(154, \"ancilla\"), index=16>,\n19: <Qubit register=(154, \"ancilla\"), index=17>,\n20: <Qubit register=(154, \"ancilla\"), index=18>,\n21: <Qubit register=(154, \"ancilla\"), index=19>,\n22: <Qubit register=(154, \"ancilla\"), index=20>,\n23: <Qubit register=(154, \"ancilla\"), index=21>,\n24: <Qubit register=(154, \"ancilla\"), index=22>,\n25: <Qubit register=(154, \"ancilla\"), index=23>,\n26: <Qubit register=(154, \"ancilla\"), index=24>,\n27: <Qubit register=(154, \"ancilla\"), index=25>,\n28: <Qubit register=(154, \"ancilla\"), index=26>,\n29: <Qubit register=(154, \"ancilla\"), index=27>,\n30: <Qubit register=(154, \"ancilla\"), index=28>,\n31: <Qubit register=(154, \"ancilla\"), index=29>,\n32: <Qubit register=(154, \"ancilla\"), index=30>,\n33: <Qubit register=(154, \"ancilla\"), index=31>,\n34: <Qubit register=(154, \"ancilla\"), index=32>,\n35: <Qubit register=(154, \"ancilla\"), index=33>,\n36: <Qubit register=(154, \"ancilla\"), index=34>,\n37: <Qubit register=(154, \"ancilla\"), index=35>,\n38: <Qubit register=(154, \"ancilla\"), index=36>,\n39: <Qubit register=(154, \"ancilla\"), index=37>,\n40: <Qubit register=(154, \"ancilla\"), index=38>,\n41: <Qubit register=(154, \"ancilla\"), index=39>,\n42: <Qubit register=(154, \"ancilla\"), index=40>,\n43: <Qubit register=(154, \"ancilla\"), index=41>,\n44: <Qubit register=(154, \"ancilla\"), index=42>,\n45: <Qubit register=(154, \"ancilla\"), index=43>,\n46: <Qubit register=(154, \"ancilla\"), index=44>,\n47: <Qubit register=(154, \"ancilla\"), index=45>,\n48: <Qubit register=(154, \"ancilla\"), index=46>,\n49: <Qubit register=(154, \"ancilla\"), index=47>,\n50: <Qubit register=(154, \"ancilla\"), index=48>,\n51: <Qubit register=(154, \"ancilla\"), index=49>,\n52: <Qubit register=(154, \"ancilla\"), index=50>,\n53: <Qubit register=(154, \"ancilla\"), index=51>,\n54: <Qubit register=(154, \"ancilla\"), index=52>,\n55: <Qubit register=(154, \"ancilla\"), index=53>,\n56: <Qubit register=(154, \"ancilla\"), index=54>,\n57: <Qubit register=(154, \"ancilla\"), index=55>,\n58: <Qubit register=(154, \"ancilla\"), index=56>,\n59: <Qubit register=(154, \"ancilla\"), index=57>,\n60: <Qubit register=(154, \"ancilla\"), index=58>,\n61: <Qubit register=(154, \"ancilla\"), index=59>,\n62: <Qubit register=(154, \"ancilla\"), index=60>,\n63: <Qubit register=(154, \"ancilla\"), index=61>,\n64: <Qubit register=(154, \"ancilla\"), index=62>,\n65: <Qubit register=(154, \"ancilla\"), index=63>,\n66: <Qubit register=(154, \"ancilla\"), index=64>,\n67: <Qubit register=(154, \"ancilla\"), index=65>,\n68: <Qubit register=(154, \"ancilla\"), index=66>,\n69: <Qubit register=(154, \"ancilla\"), index=67>,\n70: <Qubit register=(154, \"ancilla\"), index=68>,\n71: <Qubit register=(154, \"ancilla\"), index=69>,\n72: <Qubit register=(154, \"ancilla\"), index=70>,\n73: <Qubit register=(154, \"ancilla\"), index=71>,\n74: <Qubit register=(154, \"ancilla\"), index=72>,\n75: <Qubit register=(154, \"ancilla\"), index=73>,\n76: <Qubit register=(154, \"ancilla\"), index=74>,\n77: <Qubit register=(154, \"ancilla\"), index=75>,\n78: <Qubit register=(154, \"ancilla\"), index=76>,\n79: <Qubit register=(154, \"ancilla\"), index=77>,\n80: <Qubit register=(154, \"ancilla\"), index=78>,\n81: <Qubit register=(154, \"ancilla\"), index=79>,\n82: <Qubit register=(154, \"ancilla\"), index=80>,\n83: <Qubit register=(154, \"ancilla\"), index=81>,\n84: <Qubit register=(154, \"ancilla\"), index=82>,\n85: <Qubit register=(154, \"ancilla\"), index=83>,\n86: <Qubit register=(154, \"ancilla\"), index=84>,\n87: <Qubit register=(154, \"ancilla\"), index=85>,\n88: <Qubit register=(154, \"ancilla\"), index=86>,\n89: <Qubit register=(154, \"ancilla\"), index=87>,\n90: <Qubit register=(154, \"ancilla\"), index=88>,\n91: <Qubit register=(154, \"ancilla\"), index=89>,\n92: <Qubit register=(154, \"ancilla\"), index=90>,\n93: <Qubit register=(154, \"ancilla\"), index=91>,\n94: <Qubit register=(154, \"ancilla\"), index=92>,\n95: <Qubit register=(154, \"ancilla\"), index=93>,\n96: <Qubit register=(154, \"ancilla\"), index=94>,\n97: <Qubit register=(154, \"ancilla\"), index=95>,\n98: <Qubit register=(154, \"ancilla\"), index=96>,\n99: <Qubit register=(154, \"ancilla\"), index=97>,\n100: <Qubit register=(154, \"ancilla\"), index=98>,\n101: <Qubit register=(154, \"ancilla\"), index=99>,\n102: <Qubit register=(154, \"ancilla\"), index=100>,\n103: <Qubit register=(154, \"ancilla\"), index=101>,\n104: <Qubit register=(154, \"ancilla\"), index=102>,\n105: <Qubit register=(154, \"ancilla\"), index=103>,\n106: <Qubit register=(154, \"ancilla\"), index=104>,\n107: <Qubit register=(154, \"ancilla\"), index=105>,\n108: <Qubit register=(154, \"ancilla\"), index=106>,\n109: <Qubit register=(154, \"ancilla\"), index=107>,\n110: <Qubit register=(154, \"ancilla\"), index=108>,\n111: <Qubit register=(154, \"ancilla\"), index=109>,\n112: <Qubit register=(154, \"ancilla\"), index=110>,\n113: <Qubit register=(154, \"ancilla\"), index=111>,\n114: <Qubit register=(154, \"ancilla\"), index=112>,\n115: <Qubit register=(154, \"ancilla\"), index=113>,\n116: <Qubit register=(154, \"ancilla\"), index=114>,\n117: <Qubit register=(154, \"ancilla\"), index=115>,\n118: <Qubit register=(154, \"ancilla\"), index=116>,\n119: <Qubit register=(154, \"ancilla\"), index=117>,\n120: <Qubit register=(154, \"ancilla\"), index=118>,\n121: <Qubit register=(154, \"ancilla\"), index=119>,\n122: <Qubit register=(154, \"ancilla\"), index=120>,\n123: <Qubit register=(154, \"ancilla\"), index=121>,\n124: <Qubit register=(154, \"ancilla\"), index=122>,\n125: <Qubit register=(154, \"ancilla\"), index=123>,\n126: <Qubit register=(154, \"ancilla\"), index=124>,\n127: <Qubit register=(154, \"ancilla\"), index=125>,\n128: <Qubit register=(154, \"ancilla\"), index=126>,\n129: <Qubit register=(154, \"ancilla\"), index=127>,\n130: <Qubit register=(154, \"ancilla\"), index=128>,\n131: <Qubit register=(154, \"ancilla\"), index=129>,\n132: <Qubit register=(154, \"ancilla\"), index=130>,\n133: <Qubit register=(154, \"ancilla\"), index=131>,\n134: <Qubit register=(154, \"ancilla\"), index=132>,\n135: <Qubit register=(154, \"ancilla\"), index=133>,\n136: <Qubit register=(154, \"ancilla\"), index=134>,\n137: <Qubit register=(154, \"ancilla\"), index=135>,\n138: <Qubit register=(154, \"ancilla\"), index=136>,\n139: <Qubit register=(154, \"ancilla\"), index=137>,\n140: <Qubit register=(154, \"ancilla\"), index=138>,\n141: <Qubit register=(154, \"ancilla\"), index=139>,\n142: <Qubit register=(154, \"ancilla\"), index=140>,\n143: <Qubit register=(154, \"ancilla\"), index=141>,\n144: <Qubit register=(154, \"ancilla\"), index=142>,\n145: <Qubit register=(154, \"ancilla\"), index=143>,\n146: <Qubit register=(154, \"ancilla\"), index=144>,\n147: <Qubit register=(154, \"ancilla\"), index=145>,\n148: <Qubit register=(154, \"ancilla\"), index=146>,\n149: <Qubit register=(154, \"ancilla\"), index=147>,\n150: <Qubit register=(154, \"ancilla\"), index=148>,\n151: <Qubit register=(154, \"ancilla\"), index=149>,\n152: <Qubit register=(154, \"ancilla\"), index=150>,\n153: <Qubit register=(154, \"ancilla\"), index=151>,\n154: <Qubit register=(154, \"ancilla\"), index=152>,\n155: <Qubit register=(154, \"ancilla\"), index=153>\n}), input_qubit_mapping={<Qubit register=(2, \"q\"), index=0>: 0, <Qubit register=(2, \"q\"), index=1>: 1, <Qubit register=(154, \"ancilla\"), index=0>: 2, <Qubit register=(154, \"ancilla\"), index=1>: 3, <Qubit register=(154, \"ancilla\"), index=2>: 4, <Qubit register=(154, \"ancilla\"), index=3>: 5, <Qubit register=(154, \"ancilla\"), index=4>: 6, <Qubit register=(154, \"ancilla\"), index=5>: 7, <Qubit register=(154, \"ancilla\"), index=6>: 8, <Qubit register=(154, \"ancilla\"), index=7>: 9, <Qubit register=(154, \"ancilla\"), index=8>: 10, <Qubit register=(154, \"ancilla\"), index=9>: 11, <Qubit register=(154, \"ancilla\"), index=10>: 12, <Qubit register=(154, \"ancilla\"), index=11>: 13, <Qubit register=(154, \"ancilla\"), index=12>: 14, <Qubit register=(154, \"ancilla\"), index=13>: 15, <Qubit register=(154, \"ancilla\"), index=14>: 16, <Qubit register=(154, \"ancilla\"), index=15>: 17, <Qubit register=(154, \"ancilla\"), index=16>: 18, <Qubit register=(154, \"ancilla\"), index=17>: 19, <Qubit register=(154, \"ancilla\"), index=18>: 20, <Qubit register=(154, \"ancilla\"), index=19>: 21, <Qubit register=(154, \"ancilla\"), index=20>: 22, <Qubit register=(154, \"ancilla\"), index=21>: 23, <Qubit register=(154, \"ancilla\"), index=22>: 24, <Qubit register=(154, \"ancilla\"), index=23>: 25, <Qubit register=(154, \"ancilla\"), index=24>: 26, <Qubit register=(154, \"ancilla\"), index=25>: 27, <Qubit register=(154, \"ancilla\"), index=26>: 28, <Qubit register=(154, \"ancilla\"), index=27>: 29, <Qubit register=(154, \"ancilla\"), index=28>: 30, <Qubit register=(154, \"ancilla\"), index=29>: 31, <Qubit register=(154, \"ancilla\"), index=30>: 32, <Qubit register=(154, \"ancilla\"), index=31>: 33, <Qubit register=(154, \"ancilla\"), index=32>: 34, <Qubit register=(154, \"ancilla\"), index=33>: 35, <Qubit register=(154, \"ancilla\"), index=34>: 36, <Qubit register=(154, \"ancilla\"), index=35>: 37, <Qubit register=(154, \"ancilla\"), index=36>: 38, <Qubit register=(154, \"ancilla\"), index=37>: 39, <Qubit register=(154, \"ancilla\"), index=38>: 40, <Qubit register=(154, \"ancilla\"), index=39>: 41, <Qubit register=(154, \"ancilla\"), index=40>: 42, <Qubit register=(154, \"ancilla\"), index=41>: 43, <Qubit register=(154, \"ancilla\"), index=42>: 44, <Qubit register=(154, \"ancilla\"), index=43>: 45, <Qubit register=(154, \"ancilla\"), index=44>: 46, <Qubit register=(154, \"ancilla\"), index=45>: 47, <Qubit register=(154, \"ancilla\"), index=46>: 48, <Qubit register=(154, \"ancilla\"), index=47>: 49, <Qubit register=(154, \"ancilla\"), index=48>: 50, <Qubit register=(154, \"ancilla\"), index=49>: 51, <Qubit register=(154, \"ancilla\"), index=50>: 52, <Qubit register=(154, \"ancilla\"), index=51>: 53, <Qubit register=(154, \"ancilla\"), index=52>: 54, <Qubit register=(154, \"ancilla\"), index=53>: 55, <Qubit register=(154, \"ancilla\"), index=54>: 56, <Qubit register=(154, \"ancilla\"), index=55>: 57, <Qubit register=(154, \"ancilla\"), index=56>: 58, <Qubit register=(154, \"ancilla\"), index=57>: 59, <Qubit register=(154, \"ancilla\"), index=58>: 60, <Qubit register=(154, \"ancilla\"), index=59>: 61, <Qubit register=(154, \"ancilla\"), index=60>: 62, <Qubit register=(154, \"ancilla\"), index=61>: 63, <Qubit register=(154, \"ancilla\"), index=62>: 64, <Qubit register=(154, \"ancilla\"), index=63>: 65, <Qubit register=(154, \"ancilla\"), index=64>: 66, <Qubit register=(154, \"ancilla\"), index=65>: 67, <Qubit register=(154, \"ancilla\"), index=66>: 68, <Qubit register=(154, \"ancilla\"), index=67>: 69, <Qubit register=(154, \"ancilla\"), index=68>: 70, <Qubit register=(154, \"ancilla\"), index=69>: 71, <Qubit register=(154, \"ancilla\"), index=70>: 72, <Qubit register=(154, \"ancilla\"), index=71>: 73, <Qubit register=(154, \"ancilla\"), index=72>: 74, <Qubit register=(154, \"ancilla\"), index=73>: 75, <Qubit register=(154, \"ancilla\"), index=74>: 76, <Qubit register=(154, \"ancilla\"), index=75>: 77, <Qubit register=(154, \"ancilla\"), index=76>: 78, <Qubit register=(154, \"ancilla\"), index=77>: 79, <Qubit register=(154, \"ancilla\"), index=78>: 80, <Qubit register=(154, \"ancilla\"), index=79>: 81, <Qubit register=(154, \"ancilla\"), index=80>: 82, <Qubit register=(154, \"ancilla\"), index=81>: 83, <Qubit register=(154, \"ancilla\"), index=82>: 84, <Qubit register=(154, \"ancilla\"), index=83>: 85, <Qubit register=(154, \"ancilla\"), index=84>: 86, <Qubit register=(154, \"ancilla\"), index=85>: 87, <Qubit register=(154, \"ancilla\"), index=86>: 88, <Qubit register=(154, \"ancilla\"), index=87>: 89, <Qubit register=(154, \"ancilla\"), index=88>: 90, <Qubit register=(154, \"ancilla\"), index=89>: 91, <Qubit register=(154, \"ancilla\"), index=90>: 92, <Qubit register=(154, \"ancilla\"), index=91>: 93, <Qubit register=(154, \"ancilla\"), index=92>: 94, <Qubit register=(154, \"ancilla\"), index=93>: 95, <Qubit register=(154, \"ancilla\"), index=94>: 96, <Qubit register=(154, \"ancilla\"), index=95>: 97, <Qubit register=(154, \"ancilla\"), index=96>: 98, <Qubit register=(154, \"ancilla\"), index=97>: 99, <Qubit register=(154, \"ancilla\"), index=98>: 100, <Qubit register=(154, \"ancilla\"), index=99>: 101, <Qubit register=(154, \"ancilla\"), index=100>: 102, <Qubit register=(154, \"ancilla\"), index=101>: 103, <Qubit register=(154, \"ancilla\"), index=102>: 104, <Qubit register=(154, \"ancilla\"), index=103>: 105, <Qubit register=(154, \"ancilla\"), index=104>: 106, <Qubit register=(154, \"ancilla\"), index=105>: 107, <Qubit register=(154, \"ancilla\"), index=106>: 108, <Qubit register=(154, \"ancilla\"), index=107>: 109, <Qubit register=(154, \"ancilla\"), index=108>: 110, <Qubit register=(154, \"ancilla\"), index=109>: 111, <Qubit register=(154, \"ancilla\"), index=110>: 112, <Qubit register=(154, \"ancilla\"), index=111>: 113, <Qubit register=(154, \"ancilla\"), index=112>: 114, <Qubit register=(154, \"ancilla\"), index=113>: 115, <Qubit register=(154, \"ancilla\"), index=114>: 116, <Qubit register=(154, \"ancilla\"), index=115>: 117, <Qubit register=(154, \"ancilla\"), index=116>: 118, <Qubit register=(154, \"ancilla\"), index=117>: 119, <Qubit register=(154, \"ancilla\"), index=118>: 120, <Qubit register=(154, \"ancilla\"), index=119>: 121, <Qubit register=(154, \"ancilla\"), index=120>: 122, <Qubit register=(154, \"ancilla\"), index=121>: 123, <Qubit register=(154, \"ancilla\"), index=122>: 124, <Qubit register=(154, \"ancilla\"), index=123>: 125, <Qubit register=(154, \"ancilla\"), index=124>: 126, <Qubit register=(154, \"ancilla\"), index=125>: 127, <Qubit register=(154, \"ancilla\"), index=126>: 128, <Qubit register=(154, \"ancilla\"), index=127>: 129, <Qubit register=(154, \"ancilla\"), index=128>: 130, <Qubit register=(154, \"ancilla\"), index=129>: 131, <Qubit register=(154, \"ancilla\"), index=130>: 132, <Qubit register=(154, \"ancilla\"), index=131>: 133, <Qubit register=(154, \"ancilla\"), index=132>: 134, <Qubit register=(154, \"ancilla\"), index=133>: 135, <Qubit register=(154, \"ancilla\"), index=134>: 136, <Qubit register=(154, \"ancilla\"), index=135>: 137, <Qubit register=(154, \"ancilla\"), index=136>: 138, <Qubit register=(154, \"ancilla\"), index=137>: 139, <Qubit register=(154, \"ancilla\"), index=138>: 140, <Qubit register=(154, \"ancilla\"), index=139>: 141, <Qubit register=(154, \"ancilla\"), index=140>: 142, <Qubit register=(154, \"ancilla\"), index=141>: 143, <Qubit register=(154, \"ancilla\"), index=142>: 144, <Qubit register=(154, \"ancilla\"), index=143>: 145, <Qubit register=(154, \"ancilla\"), index=144>: 146, <Qubit register=(154, \"ancilla\"), index=145>: 147, <Qubit register=(154, \"ancilla\"), index=146>: 148, <Qubit register=(154, \"ancilla\"), index=147>: 149, <Qubit register=(154, \"ancilla\"), index=148>: 150, <Qubit register=(154, \"ancilla\"), index=149>: 151, <Qubit register=(154, \"ancilla\"), index=150>: 152, <Qubit register=(154, \"ancilla\"), index=151>: 153, <Qubit register=(154, \"ancilla\"), index=152>: 154, <Qubit register=(154, \"ancilla\"), index=153>: 155}, final_layout=None, _input_qubit_count=2, _output_qubit_list=[<Qubit register=(156, \"q\"), index=0>, <Qubit register=(156, \"q\"), index=1>, <Qubit register=(156, \"q\"), index=2>, <Qubit register=(156, \"q\"), index=3>, <Qubit register=(156, \"q\"), index=4>, <Qubit register=(156, \"q\"), index=5>, <Qubit register=(156, \"q\"), index=6>, <Qubit register=(156, \"q\"), index=7>, <Qubit register=(156, \"q\"), index=8>, <Qubit register=(156, \"q\"), index=9>, <Qubit register=(156, \"q\"), index=10>, <Qubit register=(156, \"q\"), index=11>, <Qubit register=(156, \"q\"), index=12>, <Qubit register=(156, \"q\"), index=13>, <Qubit register=(156, \"q\"), index=14>, <Qubit register=(156, \"q\"), index=15>, <Qubit register=(156, \"q\"), index=16>, <Qubit register=(156, \"q\"), index=17>, <Qubit register=(156, \"q\"), index=18>, <Qubit register=(156, \"q\"), index=19>, <Qubit register=(156, \"q\"), index=20>, <Qubit register=(156, \"q\"), index=21>, <Qubit register=(156, \"q\"), index=22>, <Qubit register=(156, \"q\"), index=23>, <Qubit register=(156, \"q\"), index=24>, <Qubit register=(156, \"q\"), index=25>, <Qubit register=(156, \"q\"), index=26>, <Qubit register=(156, \"q\"), index=27>, <Qubit register=(156, \"q\"), index=28>, <Qubit register=(156, \"q\"), index=29>, <Qubit register=(156, \"q\"), index=30>, <Qubit register=(156, \"q\"), index=31>, <Qubit register=(156, \"q\"), index=32>, <Qubit register=(156, \"q\"), index=33>, <Qubit register=(156, \"q\"), index=34>, <Qubit register=(156, \"q\"), index=35>, <Qubit register=(156, \"q\"), index=36>, <Qubit register=(156, \"q\"), index=37>, <Qubit register=(156, \"q\"), index=38>, <Qubit register=(156, \"q\"), index=39>, <Qubit register=(156, \"q\"), index=40>, <Qubit register=(156, \"q\"), index=41>, <Qubit register=(156, \"q\"), index=42>, <Qubit register=(156, \"q\"), index=43>, <Qubit register=(156, \"q\"), index=44>, <Qubit register=(156, \"q\"), index=45>, <Qubit register=(156, \"q\"), index=46>, <Qubit register=(156, \"q\"), index=47>, <Qubit register=(156, \"q\"), index=48>, <Qubit register=(156, \"q\"), index=49>, <Qubit register=(156, \"q\"), index=50>, <Qubit register=(156, \"q\"), index=51>, <Qubit register=(156, \"q\"), index=52>, <Qubit register=(156, \"q\"), index=53>, <Qubit register=(156, \"q\"), index=54>, <Qubit register=(156, \"q\"), index=55>, <Qubit register=(156, \"q\"), index=56>, <Qubit register=(156, \"q\"), index=57>, <Qubit register=(156, \"q\"), index=58>, <Qubit register=(156, \"q\"), index=59>, <Qubit register=(156, \"q\"), index=60>, <Qubit register=(156, \"q\"), index=61>, <Qubit register=(156, \"q\"), index=62>, <Qubit register=(156, \"q\"), index=63>, <Qubit register=(156, \"q\"), index=64>, <Qubit register=(156, \"q\"), index=65>, <Qubit register=(156, \"q\"), index=66>, <Qubit register=(156, \"q\"), index=67>, <Qubit register=(156, \"q\"), index=68>, <Qubit register=(156, \"q\"), index=69>, <Qubit register=(156, \"q\"), index=70>, <Qubit register=(156, \"q\"), index=71>, <Qubit register=(156, \"q\"), index=72>, <Qubit register=(156, \"q\"), index=73>, <Qubit register=(156, \"q\"), index=74>, <Qubit register=(156, \"q\"), index=75>, <Qubit register=(156, \"q\"), index=76>, <Qubit register=(156, \"q\"), index=77>, <Qubit register=(156, \"q\"), index=78>, <Qubit register=(156, \"q\"), index=79>, <Qubit register=(156, \"q\"), index=80>, <Qubit register=(156, \"q\"), index=81>, <Qubit register=(156, \"q\"), index=82>, <Qubit register=(156, \"q\"), index=83>, <Qubit register=(156, \"q\"), index=84>, <Qubit register=(156, \"q\"), index=85>, <Qubit register=(156, \"q\"), index=86>, <Qubit register=(156, \"q\"), index=87>, <Qubit register=(156, \"q\"), index=88>, <Qubit register=(156, \"q\"), index=89>, <Qubit register=(156, \"q\"), index=90>, <Qubit register=(156, \"q\"), index=91>, <Qubit register=(156, \"q\"), index=92>, <Qubit register=(156, \"q\"), index=93>, <Qubit register=(156, \"q\"), index=94>, <Qubit register=(156, \"q\"), index=95>, <Qubit register=(156, \"q\"), index=96>, <Qubit register=(156, \"q\"), index=97>, <Qubit register=(156, \"q\"), index=98>, <Qubit register=(156, \"q\"), index=99>, <Qubit register=(156, \"q\"), index=100>, <Qubit register=(156, \"q\"), index=101>, <Qubit register=(156, \"q\"), index=102>, <Qubit register=(156, \"q\"), index=103>, <Qubit register=(156, \"q\"), index=104>, <Qubit register=(156, \"q\"), index=105>, <Qubit register=(156, \"q\"), index=106>, <Qubit register=(156, \"q\"), index=107>, <Qubit register=(156, \"q\"), index=108>, <Qubit register=(156, \"q\"), index=109>, <Qubit register=(156, \"q\"), index=110>, <Qubit register=(156, \"q\"), index=111>, <Qubit register=(156, \"q\"), index=112>, <Qubit register=(156, \"q\"), index=113>, <Qubit register=(156, \"q\"), index=114>, <Qubit register=(156, \"q\"), index=115>, <Qubit register=(156, \"q\"), index=116>, <Qubit register=(156, \"q\"), index=117>, <Qubit register=(156, \"q\"), index=118>, <Qubit register=(156, \"q\"), index=119>, <Qubit register=(156, \"q\"), index=120>, <Qubit register=(156, \"q\"), index=121>, <Qubit register=(156, \"q\"), index=122>, <Qubit register=(156, \"q\"), index=123>, <Qubit register=(156, \"q\"), index=124>, <Qubit register=(156, \"q\"), index=125>, <Qubit register=(156, \"q\"), index=126>, <Qubit register=(156, \"q\"), index=127>, <Qubit register=(156, \"q\"), index=128>, <Qubit register=(156, \"q\"), index=129>, <Qubit register=(156, \"q\"), index=130>, <Qubit register=(156, \"q\"), index=131>, <Qubit register=(156, \"q\"), index=132>, <Qubit register=(156, \"q\"), index=133>, <Qubit register=(156, \"q\"), index=134>, <Qubit register=(156, \"q\"), index=135>, <Qubit register=(156, \"q\"), index=136>, <Qubit register=(156, \"q\"), index=137>, <Qubit register=(156, \"q\"), index=138>, <Qubit register=(156, \"q\"), index=139>, <Qubit register=(156, \"q\"), index=140>, <Qubit register=(156, \"q\"), index=141>, <Qubit register=(156, \"q\"), index=142>, <Qubit register=(156, \"q\"), index=143>, <Qubit register=(156, \"q\"), index=144>, <Qubit register=(156, \"q\"), index=145>, <Qubit register=(156, \"q\"), index=146>, <Qubit register=(156, \"q\"), index=147>, <Qubit register=(156, \"q\"), index=148>, <Qubit register=(156, \"q\"), index=149>, <Qubit register=(156, \"q\"), index=150>, <Qubit register=(156, \"q\"), index=151>, <Qubit register=(156, \"q\"), index=152>, <Qubit register=(156, \"q\"), index=153>, <Qubit register=(156, \"q\"), index=154>, <Qubit register=(156, \"q\"), index=155>])",
+  "hardware_vs_exact_mae": 0.010736527183695917,
+  "hardware_vs_exact_rmse": 0.01456232965401834,
+  "circuits": [
+    {
+      "i": 1,
+      "j": 0,
+      "counts": {
+        "10": 30,
+        "00": 682,
+        "11": 282,
+        "01": 30
+      },
+      "kernel_estimate": 0.666015625,
+      "exact_reference": 0.6479449347638088,
+      "absolute_error": 0.018070690236191234
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "counts": {
+        "11": 820,
+        "01": 79,
+        "00": 97,
+        "10": 28
+      },
+      "kernel_estimate": 0.0947265625,
+      "exact_reference": 0.08629345413293982,
+      "absolute_error": 0.008433108367060183
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "counts": {
+        "11": 780,
+        "00": 77,
+        "01": 65,
+        "10": 102
+      },
+      "kernel_estimate": 0.0751953125,
+      "exact_reference": 0.0755609863144832,
+      "absolute_error": 0.0003656738144832
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "counts": {
+        "11": 714,
+        "00": 103,
+        "01": 87,
+        "10": 120
+      },
+      "kernel_estimate": 0.1005859375,
+      "exact_reference": 0.09532552365122675,
+      "absolute_error": 0.005260413848773252
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "counts": {
+        "11": 825,
+        "01": 99,
+        "00": 67,
+        "10": 33
+      },
+      "kernel_estimate": 0.0654296875,
+      "exact_reference": 0.06458864618557161,
+      "absolute_error": 0.0008410413144283868
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "counts": {
+        "10": 187,
+        "00": 596,
+        "11": 59,
+        "01": 182
+      },
+      "kernel_estimate": 0.58203125,
+      "exact_reference": 0.5610037505710261,
+      "absolute_error": 0.02102749942897386
+    },
+    {
+      "i": 4,
+      "j": 0,
+      "counts": {
+        "00": 952,
+        "11": 39,
+        "10": 21,
+        "01": 12
+      },
+      "kernel_estimate": 0.9296875,
+      "exact_reference": 0.9489054124664922,
+      "absolute_error": 0.019217912466492182
+    },
+    {
+      "i": 4,
+      "j": 1,
+      "counts": {
+        "00": 784,
+        "11": 151,
+        "01": 67,
+        "10": 22
+      },
+      "kernel_estimate": 0.765625,
+      "exact_reference": 0.7798938080295705,
+      "absolute_error": 0.014268808029570534
+    },
+    {
+      "i": 4,
+      "j": 2,
+      "counts": {
+        "11": 863,
+        "01": 116,
+        "10": 24,
+        "00": 21
+      },
+      "kernel_estimate": 0.0205078125,
+      "exact_reference": 0.01177163086474616,
+      "absolute_error": 0.00873618163525384
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "counts": {
+        "01": 50,
+        "11": 813,
+        "10": 135,
+        "00": 26
+      },
+      "kernel_estimate": 0.025390625,
+      "exact_reference": 0.019951568296735993,
+      "absolute_error": 0.005439056703264007
+    },
+    {
+      "i": 5,
+      "j": 0,
+      "counts": {
+        "10": 141,
+        "00": 453,
+        "11": 305,
+        "01": 125
+      },
+      "kernel_estimate": 0.4423828125,
+      "exact_reference": 0.4570974834691095,
+      "absolute_error": 0.0147146709691095
+    },
+    {
+      "i": 5,
+      "j": 1,
+      "counts": {
+        "11": 42,
+        "01": 218,
+        "10": 126,
+        "00": 638
+      },
+      "kernel_estimate": 0.623046875,
+      "exact_reference": 0.6202085616160227,
+      "absolute_error": 0.002838313383977331
+    },
+    {
+      "i": 5,
+      "j": 2,
+      "counts": {
+        "00": 137,
+        "11": 802,
+        "10": 35,
+        "01": 50
+      },
+      "kernel_estimate": 0.1337890625,
+      "exact_reference": 0.12104362506690038,
+      "absolute_error": 0.012745437433099624
+    },
+    {
+      "i": 5,
+      "j": 3,
+      "counts": {
+        "00": 196,
+        "11": 348,
+        "10": 211,
+        "01": 269
+      },
+      "kernel_estimate": 0.19140625,
+      "exact_reference": 0.1916807779514351,
+      "absolute_error": 0.000274527951435094
+    },
+    {
+      "i": 5,
+      "j": 4,
+      "counts": {
+        "10": 219,
+        "00": 529,
+        "01": 110,
+        "11": 166
+      },
+      "kernel_estimate": 0.5166015625,
+      "exact_reference": 0.5385368706935244,
+      "absolute_error": 0.021935308193524405
+    },
+    {
+      "i": 6,
+      "j": 0,
+      "counts": {
+        "00": 908,
+        "11": 56,
+        "01": 22,
+        "10": 38
+      },
+      "kernel_estimate": 0.88671875,
+      "exact_reference": 0.9265027463759197,
+      "absolute_error": 0.03978399637591967
+    },
+    {
+      "i": 6,
+      "j": 1,
+      "counts": {
+        "00": 776,
+        "11": 129,
+        "01": 79,
+        "10": 40
+      },
+      "kernel_estimate": 0.7578125,
+      "exact_reference": 0.7703698994424898,
+      "absolute_error": 0.012557399442489792
+    },
+    {
+      "i": 6,
+      "j": 2,
+      "counts": {
+        "11": 861,
+        "01": 138,
+        "00": 15,
+        "10": 10
+      },
+      "kernel_estimate": 0.0146484375,
+      "exact_reference": 0.007131993891429799,
+      "absolute_error": 0.007516443608570201
+    },
+    {
+      "i": 6,
+      "j": 3,
+      "counts": {
+        "11": 778,
+        "10": 196,
+        "01": 32,
+        "00": 18
+      },
+      "kernel_estimate": 0.017578125,
+      "exact_reference": 0.013843855372060489,
+      "absolute_error": 0.0037342696279395113
+    },
+    {
+      "i": 6,
+      "j": 4,
+      "counts": {
+        "00": 999,
+        "10": 10,
+        "01": 14,
+        "11": 1
+      },
+      "kernel_estimate": 0.9755859375,
+      "exact_reference": 0.9966403577338403,
+      "absolute_error": 0.0210544202338403
+    },
+    {
+      "i": 6,
+      "j": 5,
+      "counts": {
+        "11": 148,
+        "10": 242,
+        "00": 563,
+        "01": 71
+      },
+      "kernel_estimate": 0.5498046875,
+      "exact_reference": 0.5320184732426777,
+      "absolute_error": 0.017786214257322297
+    },
+    {
+      "i": 7,
+      "j": 0,
+      "counts": {
+        "00": 469,
+        "01": 156,
+        "10": 107,
+        "11": 292
+      },
+      "kernel_estimate": 0.4580078125,
+      "exact_reference": 0.47083170836970795,
+      "absolute_error": 0.012823895869707946
+    },
+    {
+      "i": 7,
+      "j": 1,
+      "counts": {
+        "00": 571,
+        "01": 379,
+        "10": 49,
+        "11": 25
+      },
+      "kernel_estimate": 0.5576171875,
+      "exact_reference": 0.5589095807494346,
+      "absolute_error": 0.0012923932494346424
+    },
+    {
+      "i": 7,
+      "j": 2,
+      "counts": {
+        "11": 777,
+        "01": 44,
+        "00": 101,
+        "10": 102
+      },
+      "kernel_estimate": 0.0986328125,
+      "exact_reference": 0.09801242261342606,
+      "absolute_error": 0.0006203898865739382
+    },
+    {
+      "i": 7,
+      "j": 3,
+      "counts": {
+        "10": 351,
+        "00": 196,
+        "01": 161,
+        "11": 316
+      },
+      "kernel_estimate": 0.19140625,
+      "exact_reference": 0.18029337748119748,
+      "absolute_error": 0.011112872518802525
+    },
+    {
+      "i": 7,
+      "j": 4,
+      "counts": {
+        "00": 542,
+        "10": 128,
+        "01": 184,
+        "11": 170
+      },
+      "kernel_estimate": 0.529296875,
+      "exact_reference": 0.5763485663014407,
+      "absolute_error": 0.04705169130144071
+    },
+    {
+      "i": 7,
+      "j": 5,
+      "counts": {
+        "00": 972,
+        "01": 19,
+        "10": 30,
+        "11": 3
+      },
+      "kernel_estimate": 0.94921875,
+      "exact_reference": 0.9541108876612432,
+      "absolute_error": 0.00489213766124319
+    },
+    {
+      "i": 7,
+      "j": 6,
+      "counts": {
+        "01": 144,
+        "11": 134,
+        "10": 157,
+        "00": 589
+      },
+      "kernel_estimate": 0.5751953125,
+      "exact_reference": 0.584816882270054,
+      "absolute_error": 0.009621569770054017
+    },
+    {
+      "i": 8,
+      "j": 0,
+      "counts": {
+        "11": 764,
+        "00": 167,
+        "01": 79,
+        "10": 14
+      },
+      "kernel_estimate": 0.1630859375,
+      "exact_reference": 0.1427678883313189,
+      "absolute_error": 0.0203180491686811
+    },
+    {
+      "i": 8,
+      "j": 1,
+      "counts": {
+        "00": 661,
+        "11": 250,
+        "10": 74,
+        "01": 39
+      },
+      "kernel_estimate": 0.6455078125,
+      "exact_reference": 0.6518046823774951,
+      "absolute_error": 0.006296869877495115
+    },
+    {
+      "i": 8,
+      "j": 2,
+      "counts": {
+        "11": 307,
+        "01": 123,
+        "10": 173,
+        "00": 421
+      },
+      "kernel_estimate": 0.4111328125,
+      "exact_reference": 0.40572562799400924,
+      "absolute_error": 0.005407184505990759
+    },
+    {
+      "i": 8,
+      "j": 3,
+      "counts": {
+        "11": 434,
+        "00": 513,
+        "01": 38,
+        "10": 39
+      },
+      "kernel_estimate": 0.5009765625,
+      "exact_reference": 0.5170826000267421,
+      "absolute_error": 0.016106037526742112
+    },
+    {
+      "i": 8,
+      "j": 4,
+      "counts": {
+        "11": 654,
+        "00": 310,
+        "10": 25,
+        "01": 35
+      },
+      "kernel_estimate": 0.302734375,
+      "exact_reference": 0.3056449891974589,
+      "absolute_error": 0.002910614197458916
+    },
+    {
+      "i": 8,
+      "j": 5,
+      "counts": {
+        "00": 396,
+        "01": 173,
+        "10": 297,
+        "11": 158
+      },
+      "kernel_estimate": 0.38671875,
+      "exact_reference": 0.3853567397510239,
+      "absolute_error": 0.0013620102489760866
+    },
+    {
+      "i": 8,
+      "j": 6,
+      "counts": {
+        "11": 605,
+        "00": 330,
+        "10": 49,
+        "01": 40
+      },
+      "kernel_estimate": 0.322265625,
+      "exact_reference": 0.3254341074475506,
+      "absolute_error": 0.00316848244755058
+    },
+    {
+      "i": 8,
+      "j": 7,
+      "counts": {
+        "00": 417,
+        "10": 203,
+        "01": 244,
+        "11": 160
+      },
+      "kernel_estimate": 0.4072265625,
+      "exact_reference": 0.3947560304447125,
+      "absolute_error": 0.012470532055287475
+    },
+    {
+      "i": 9,
+      "j": 0,
+      "counts": {
+        "11": 457,
+        "00": 430,
+        "01": 85,
+        "10": 52
+      },
+      "kernel_estimate": 0.419921875,
+      "exact_reference": 0.456914834116821,
+      "absolute_error": 0.03699295911682099
+    },
+    {
+      "i": 9,
+      "j": 1,
+      "counts": {
+        "10": 101,
+        "00": 797,
+        "01": 89,
+        "11": 37
+      },
+      "kernel_estimate": 0.7783203125,
+      "exact_reference": 0.8005369473177438,
+      "absolute_error": 0.02221663481774383
+    },
+    {
+      "i": 9,
+      "j": 2,
+      "counts": {
+        "11": 570,
+        "01": 229,
+        "00": 166,
+        "10": 59
+      },
+      "kernel_estimate": 0.162109375,
+      "exact_reference": 0.14483321795346846,
+      "absolute_error": 0.017276157046531543
+    },
+    {
+      "i": 9,
+      "j": 3,
+      "counts": {
+        "11": 717,
+        "00": 151,
+        "10": 113,
+        "01": 43
+      },
+      "kernel_estimate": 0.1474609375,
+      "exact_reference": 0.15416739541250027,
+      "absolute_error": 0.006706457912500269
+    },
+    {
+      "i": 9,
+      "j": 4,
+      "counts": {
+        "00": 673,
+        "11": 293,
+        "10": 31,
+        "01": 27
+      },
+      "kernel_estimate": 0.6572265625,
+      "exact_reference": 0.6694584235447236,
+      "absolute_error": 0.012231861044723624
+    },
+    {
+      "i": 9,
+      "j": 5,
+      "counts": {
+        "10": 428,
+        "00": 505,
+        "01": 53,
+        "11": 38
+      },
+      "kernel_estimate": 0.4931640625,
+      "exact_reference": 0.49374204128498816,
+      "absolute_error": 0.0005779787849881646
+    },
+    {
+      "i": 9,
+      "j": 6,
+      "counts": {
+        "11": 289,
+        "10": 31,
+        "00": 682,
+        "01": 22
+      },
+      "kernel_estimate": 0.666015625,
+      "exact_reference": 0.7001343498737913,
+      "absolute_error": 0.034118724873791306
+    },
+    {
+      "i": 9,
+      "j": 7,
+      "counts": {
+        "10": 247,
+        "01": 134,
+        "00": 577,
+        "11": 66
+      },
+      "kernel_estimate": 0.5634765625,
+      "exact_reference": 0.5620293043465103,
+      "absolute_error": 0.0014472581534896722
+    },
+    {
+      "i": 9,
+      "j": 8,
+      "counts": {
+        "00": 830,
+        "11": 151,
+        "01": 25,
+        "10": 18
+      },
+      "kernel_estimate": 0.810546875,
+      "exact_reference": 0.825811811437699,
+      "absolute_error": 0.015264936437698995
+    },
+    {
+      "i": 10,
+      "j": 0,
+      "counts": {
+        "11": 194,
+        "00": 287,
+        "01": 202,
+        "10": 341
+      },
+      "kernel_estimate": 0.2802734375,
+      "exact_reference": 0.289842255758903,
+      "absolute_error": 0.009568818258902989
+    },
+    {
+      "i": 10,
+      "j": 1,
+      "counts": {
+        "01": 481,
+        "00": 68,
+        "10": 60,
+        "11": 415
+      },
+      "kernel_estimate": 0.06640625,
+      "exact_reference": 0.06114917363940118,
+      "absolute_error": 0.005257076360598821
+    },
+    {
+      "i": 10,
+      "j": 2,
+      "counts": {
+        "11": 76,
+        "01": 255,
+        "00": 186,
+        "10": 507
+      },
+      "kernel_estimate": 0.181640625,
+      "exact_reference": 0.16063866302240032,
+      "absolute_error": 0.02100196197759968
+    },
+    {
+      "i": 10,
+      "j": 3,
+      "counts": {
+        "11": 181,
+        "10": 202,
+        "00": 487,
+        "01": 154
+      },
+      "kernel_estimate": 0.4755859375,
+      "exact_reference": 0.47801573174855916,
+      "absolute_error": 0.0024297942485591584
+    },
+    {
+      "i": 10,
+      "j": 4,
+      "counts": {
+        "00": 242,
+        "11": 363,
+        "01": 233,
+        "10": 186
+      },
+      "kernel_estimate": 0.236328125,
+      "exact_reference": 0.23932685230627232,
+      "absolute_error": 0.0029987273062723196
+    },
+    {
+      "i": 10,
+      "j": 5,
+      "counts": {
+        "01": 786,
+        "11": 87,
+        "10": 58,
+        "00": 93
+      },
+      "kernel_estimate": 0.0908203125,
+      "exact_reference": 0.07929082670429079,
+      "absolute_error": 0.011529485795709213
+    },
+    {
+      "i": 10,
+      "j": 6,
+      "counts": {
+        "11": 375,
+        "00": 245,
+        "01": 252,
+        "10": 152
+      },
+      "kernel_estimate": 0.2392578125,
+      "exact_reference": 0.24191688114730792,
+      "absolute_error": 0.002659068647307916
+    },
+    {
+      "i": 10,
+      "j": 7,
+      "counts": {
+        "01": 587,
+        "00": 170,
+        "10": 94,
+        "11": 173
+      },
+      "kernel_estimate": 0.166015625,
+      "exact_reference": 0.15511708307463137,
+      "absolute_error": 0.010898541925368627
+    },
+    {
+      "i": 10,
+      "j": 8,
+      "counts": {
+        "01": 264,
+        "11": 655,
+        "00": 71,
+        "10": 34
+      },
+      "kernel_estimate": 0.0693359375,
+      "exact_reference": 0.055241686375893315,
+      "absolute_error": 0.014094251124106685
+    },
+    {
+      "i": 10,
+      "j": 9,
+      "counts": {
+        "11": 741,
+        "01": 253,
+        "10": 16,
+        "00": 14
+      },
+      "kernel_estimate": 0.013671875,
+      "exact_reference": 0.011415905904229796,
+      "absolute_error": 0.0022559690957702043
+    },
+    {
+      "i": 11,
+      "j": 0,
+      "counts": {
+        "11": 856,
+        "00": 12,
+        "10": 102,
+        "01": 54
+      },
+      "kernel_estimate": 0.01171875,
+      "exact_reference": 0.005142451777762504,
+      "absolute_error": 0.006576298222237496
+    },
+    {
+      "i": 11,
+      "j": 1,
+      "counts": {
+        "11": 601,
+        "00": 345,
+        "10": 30,
+        "01": 48
+      },
+      "kernel_estimate": 0.3369140625,
+      "exact_reference": 0.3327717373330401,
+      "absolute_error": 0.004142325166959893
+    },
+    {
+      "i": 11,
+      "j": 2,
+      "counts": {
+        "00": 589,
+        "01": 141,
+        "10": 172,
+        "11": 122
+      },
+      "kernel_estimate": 0.5751953125,
+      "exact_reference": 0.5775730245251361,
+      "absolute_error": 0.002377712025136147
+    },
+    {
+      "i": 11,
+      "j": 3,
+      "counts": {
+        "10": 11,
+        "00": 890,
+        "11": 115,
+        "01": 8
+      },
+      "kernel_estimate": 0.869140625,
+      "exact_reference": 0.862432432611237,
+      "absolute_error": 0.006708192388762968
+    },
+    {
+      "i": 11,
+      "j": 4,
+      "counts": {
+        "11": 849,
+        "10": 94,
+        "00": 54,
+        "01": 27
+      },
+      "kernel_estimate": 0.052734375,
+      "exact_reference": 0.04843192791374931,
+      "absolute_error": 0.004302447086250688
+    },
+    {
+      "i": 11,
+      "j": 5,
+      "counts": {
+        "00": 250,
+        "01": 260,
+        "11": 288,
+        "10": 226
+      },
+      "kernel_estimate": 0.244140625,
+      "exact_reference": 0.24928884469285528,
+      "absolute_error": 0.005148219692855283
+    },
+    {
+      "i": 11,
+      "j": 6,
+      "counts": {
+        "11": 810,
+        "10": 140,
+        "01": 23,
+        "00": 51
+      },
+      "kernel_estimate": 0.0498046875,
+      "exact_reference": 0.05605103150123492,
+      "absolute_error": 0.006246344001234923
+    },
+    {
+      "i": 11,
+      "j": 7,
+      "counts": {
+        "10": 274,
+        "00": 247,
+        "11": 270,
+        "01": 233
+      },
+      "kernel_estimate": 0.2412109375,
+      "exact_reference": 0.22612605451083914,
+      "absolute_error": 0.015084882989160858
+    },
+    {
+      "i": 11,
+      "j": 8,
+      "counts": {
+        "00": 837,
+        "01": 33,
+        "11": 135,
+        "10": 19
+      },
+      "kernel_estimate": 0.8173828125,
+      "exact_reference": 0.8399011632332688,
+      "absolute_error": 0.0225183507332688
+    },
+    {
+      "i": 11,
+      "j": 9,
+      "counts": {
+        "00": 472,
+        "11": 433,
+        "10": 56,
+        "01": 63
+      },
+      "kernel_estimate": 0.4609375,
+      "exact_reference": 0.4569884488710935,
+      "absolute_error": 0.003949051128906478
+    },
+    {
+      "i": 12,
+      "j": 0,
+      "counts": {
+        "00": 217,
+        "10": 33,
+        "11": 745,
+        "01": 29
+      },
+      "kernel_estimate": 0.2119140625,
+      "exact_reference": 0.21093861530533903,
+      "absolute_error": 0.0009754471946609722
+    },
+    {
+      "i": 12,
+      "j": 1,
+      "counts": {
+        "11": 816,
+        "01": 27,
+        "10": 162,
+        "00": 19
+      },
+      "kernel_estimate": 0.0185546875,
+      "exact_reference": 0.01198107778487755,
+      "absolute_error": 0.00657360971512245
+    },
+    {
+      "i": 12,
+      "j": 2,
+      "counts": {
+        "00": 944,
+        "01": 28,
+        "11": 34,
+        "10": 18
+      },
+      "kernel_estimate": 0.921875,
+      "exact_reference": 0.9462480611696575,
+      "absolute_error": 0.02437306116965754
+    },
+    {
+      "i": 12,
+      "j": 3,
+      "counts": {
+        "01": 278,
+        "00": 563,
+        "10": 123,
+        "11": 60
+      },
+      "kernel_estimate": 0.5498046875,
+      "exact_reference": 0.5781992554638198,
+      "absolute_error": 0.028394567963819783
+    },
+    {
+      "i": 12,
+      "j": 4,
+      "counts": {
+        "11": 852,
+        "10": 32,
+        "00": 77,
+        "01": 63
+      },
+      "kernel_estimate": 0.0751953125,
+      "exact_reference": 0.07846388936716442,
+      "absolute_error": 0.003268576867164419
+    },
+    {
+      "i": 12,
+      "j": 5,
+      "counts": {
+        "11": 845,
+        "01": 117,
+        "00": 37,
+        "10": 25
+      },
+      "kernel_estimate": 0.0361328125,
+      "exact_reference": 0.030728229050615716,
+      "absolute_error": 0.005404583449384284
+    },
+    {
+      "i": 12,
+      "j": 6,
+      "counts": {
+        "11": 843,
+        "00": 80,
+        "01": 82,
+        "10": 19
+      },
+      "kernel_estimate": 0.078125,
+      "exact_reference": 0.06644581160697219,
+      "absolute_error": 0.011679188393027812
+    },
+    {
+      "i": 12,
+      "j": 7,
+      "counts": {
+        "11": 871,
+        "10": 79,
+        "01": 55,
+        "00": 19
+      },
+      "kernel_estimate": 0.0185546875,
+      "exact_reference": 0.023222011721359518,
+      "absolute_error": 0.004667324221359518
+    },
+    {
+      "i": 12,
+      "j": 8,
+      "counts": {
+        "10": 106,
+        "11": 470,
+        "00": 314,
+        "01": 134
+      },
+      "kernel_estimate": 0.306640625,
+      "exact_reference": 0.3056367038122229,
+      "absolute_error": 0.0010039211877770904
+    },
+    {
+      "i": 12,
+      "j": 9,
+      "counts": {
+        "11": 752,
+        "00": 69,
+        "01": 171,
+        "10": 32
+      },
+      "kernel_estimate": 0.0673828125,
+      "exact_reference": 0.06712015785519526,
+      "absolute_error": 0.00026265464480473844
+    }
+  ],
+  "note": "Physical status verified from backend.simulator=False before submission."
+}

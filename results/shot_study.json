@@ -1,0 +1,149 @@
+[
+  {
+    "shots": 128,
+    "repeats": 5,
+    "train_circuits_per_repeat": 780,
+    "test_train_circuits_per_repeat": 640,
+    "total_circuits_per_repeat": 1420,
+    "selected_C_from_exact_training_CV": 1.0,
+    "exact_subset_test_accuracy": 0.5625,
+    "accuracy_tolerance": 0.0625,
+    "accuracy_mean": 0.575,
+    "accuracy_std": 0.05229125165837972,
+    "accuracy_min": 0.5,
+    "accuracy_max": 0.625,
+    "kernel_rmse_mean": 0.0342737827549149,
+    "kernel_rmse_std": 0.001065781795019382,
+    "match_rate_within_tolerance": 1.0,
+    "runs": [
+      {
+        "seed": 2026,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.03461102178782386,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2027,
+        "test_accuracy": 0.5,
+        "kernel_rmse": 0.03305868924926199,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2028,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.035695060098651005,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2029,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.0333752948642909,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2030,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.03462884777454676,
+        "matches_within_one_test_example": true
+      }
+    ]
+  },
+  {
+    "shots": 512,
+    "repeats": 5,
+    "train_circuits_per_repeat": 780,
+    "test_train_circuits_per_repeat": 640,
+    "total_circuits_per_repeat": 1420,
+    "selected_C_from_exact_training_CV": 1.0,
+    "exact_subset_test_accuracy": 0.5625,
+    "accuracy_tolerance": 0.0625,
+    "accuracy_mean": 0.5875,
+    "accuracy_std": 0.05590169943749474,
+    "accuracy_min": 0.5,
+    "accuracy_max": 0.625,
+    "kernel_rmse_mean": 0.017214773926322657,
+    "kernel_rmse_std": 0.00032720032651381185,
+    "match_rate_within_tolerance": 1.0,
+    "runs": [
+      {
+        "seed": 2026,
+        "test_accuracy": 0.5,
+        "kernel_rmse": 0.017109137397014106,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2027,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.017740955808530728,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2028,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.017301524845894964,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2029,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.01700592137645445,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2030,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.016916330203719042,
+        "matches_within_one_test_example": true
+      }
+    ]
+  },
+  {
+    "shots": 2048,
+    "repeats": 5,
+    "train_circuits_per_repeat": 780,
+    "test_train_circuits_per_repeat": 640,
+    "total_circuits_per_repeat": 1420,
+    "selected_C_from_exact_training_CV": 1.0,
+    "exact_subset_test_accuracy": 0.5625,
+    "accuracy_tolerance": 0.0625,
+    "accuracy_mean": 0.5875,
+    "accuracy_std": 0.03423265984407288,
+    "accuracy_min": 0.5625,
+    "accuracy_max": 0.625,
+    "kernel_rmse_mean": 0.008421409144054174,
+    "kernel_rmse_std": 0.0003071164653457107,
+    "match_rate_within_tolerance": 1.0,
+    "runs": [
+      {
+        "seed": 2026,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.008550143551437019,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2027,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.008749455028707146,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2028,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.008618546896245055,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2029,
+        "test_accuracy": 0.5625,
+        "kernel_rmse": 0.008079825734050992,
+        "matches_within_one_test_example": true
+      },
+      {
+        "seed": 2030,
+        "test_accuracy": 0.625,
+        "kernel_rmse": 0.008109074509830663,
+        "matches_within_one_test_example": true
+      }
+    ]
+  }
+]

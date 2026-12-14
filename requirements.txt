@@ -1,0 +1,9 @@
+# Tested against current APIs when installed together in a fresh Python 3.11+ environment.
+qiskit>=2.5.2,<3
+qiskit-aer>=0.17,<1
+qiskit-ibm-runtime>=0.50,<1
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+pandas>=2.2,<4
+jupyterlab>=4,<5
